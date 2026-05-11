@@ -1,0 +1,48 @@
+export default function AuditingNotesWebsite() { const chapters = [ { title: 'Chapter 1 — Introduction of Auditing', color: 'from-pink-500 to-red-500', points: [ 'Auditing means examining financial statements, records, and transactions.', 'Main objective is to verify whether accounts are true and fair.', 'Auditing helps detect fraud and errors.', 'Professional skepticism is important in auditing.', 'Auditors must follow ethics such as integrity and confidentiality.', 'Types of audit include internal audit, external audit, statutory audit, and continuous audit.', 'Advantages include reliability and investor confidence.', ], }, { title: 'Chapter 2 — Audit Rules & Ethics', color: 'from-blue-500 to-cyan-500', points: [ 'Audit standards improve quality and consistency.', 'Auditors should remain independent.', 'Confidentiality means company information must be protected.', 'Professional behavior and competence are essential.', 'SLAuS standards guide auditing procedures.', 'Ethics improve public confidence in auditing.', ], }, { title: 'Chapter 3 — Internal Control System', color: 'from-green-500 to-emerald-500', points: [ 'Internal control protects company assets.', 'It reduces fraud and accounting mistakes.', 'Segregation of duties prevents misuse of power.', 'Internal audit checks effectiveness of controls.', 'Control environment and monitoring are key components.', 'Weak internal controls increase business risk.', ], }, { title: 'Chapter 4 — Audit Planning', color: 'from-yellow-500 to-orange-500', points: [ 'Audit planning improves efficiency and quality.', 'Auditors identify risk areas before starting work.', 'Audit program lists procedures and responsibilities.', 'Materiality helps identify significant issues.', 'Audit risks include inherent risk, control risk, and detection risk.', 'Planning reduces time and cost.', ], }, { title: 'Chapter 5 — Audit Documentation', color: 'from-purple-500 to-fuchsia-500', points: [ 'Audit documentation records evidence and conclusions.', 'Working papers support audit opinion.', 'Permanent files contain long-term records.', 'Current files contain present year audit records.', 'Documentation should be clear, complete, and organized.', 'Working papers belong to the auditor.', ], }, { title: 'Chapter 6 — Internal Audit', color: 'from-indigo-500 to-blue-700', points: [ 'Internal audit reviews business operations and controls.', 'It helps management improve efficiency.', 'Internal auditors identify weaknesses and risks.', 'Internal audit is continuous in nature.', 'Reports contain findings and recommendations.', 'Internal audit supports fraud prevention.', ], }, { title: 'Chapter 7 — Audit Evidence', color: 'from-teal-500 to-cyan-700', points: [ 'Audit evidence supports the auditor’s final opinion.', 'Evidence should be sufficient and reliable.', 'Sources include invoices, vouchers, and bank confirmations.', 'Methods include inspection, observation, inquiry, and recalculation.', 'External evidence is more reliable than oral evidence.', 'Audit sampling saves time and cost.', ], }, { title: 'Chapter 8 — Verification', color: 'from-rose-500 to-pink-700', points: [ 'Verification confirms existence and ownership of assets.', 'Cash, stock, debtors, and fixed assets must be verified.', 'Liabilities such as creditors and loans are also checked.', 'Valuation ensures correct financial reporting.', 'Physical inspection helps prevent fraud.', 'Verification improves reliability of accounts.', ], }, { title: 'Chapter 9 — Errors & Fraud', color: 'from-red-500 to-orange-700', points: [ 'Errors are unintentional accounting mistakes.', 'Fraud is intentional manipulation or cheating.', 'Types of errors include omission and commission.', 'Fraud includes fake invoices and theft of cash.', 'Strong internal controls reduce fraud risk.', 'Auditors must identify warning signs of fraud.', ], }, { title: 'Chapter 10 — Audit Report', color: 'from-violet-500 to-purple-700', points: [ 'Audit report gives the auditor’s opinion.', 'Unqualified opinion is the best audit opinion.', 'Qualified, adverse, and disclaimer opinions are also used.', 'Audit reports help shareholders and investors.', 'Management is responsible for preparing financial statements.', 'Audit reports improve trust and transparency.', ], }, ];
+
+return ( <div className="min-h-screen bg-gradient-to-br from-black via-gray-900 to-black text-white p-6"> <div className="max-w-6xl mx-auto"> <div className="text-center mb-12"> <h1 className="text-6xl font-extrabold bg-gradient-to-r from-pink-500 via-cyan-400 to-yellow-400 text-transparent bg-clip-text mb-4"> Auditing Notes Website 🚀 </h1>
+
+<p className="text-gray-300 text-xl">
+        Colorful auditing notes website created from your PDF 📘
+      </p>
+    </div>
+
+    <div className="grid md:grid-cols-2 gap-8">
+      {chapters.map((chapter, index) => (
+        <div
+          key={index}
+          className={rounded-3xl p-[2px] bg-gradient-to-r ${chapter.color} shadow-2xl hover:scale-105 transition duration-300}
+        >
+          <div className="bg-gray-950 rounded-3xl p-6 h-full">
+            <h2 className="text-2xl font-bold mb-4 text-white">
+              {chapter.title}
+            </h2>
+
+            <ul className="space-y-3 text-gray-300">
+              {chapter.points.map((point, i) => (
+                <li
+                  key={i}
+                  className="bg-gray-900 rounded-xl p-3 border border-gray-700"
+                >
+                  ✨ {point}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      ))}
+    </div>
+
+    <div className="mt-16 text-center">
+      <button className="bg-gradient-to-r from-pink-500 to-cyan-500 px-8 py-4 rounded-2xl text-xl font-bold shadow-xl hover:scale-110 transition duration-300">
+        Download Notes 📘
+      </button>
+    </div>
+
+    <footer className="text-center text-gray-500 mt-16 pb-6 text-lg">
+      Made with ❤️ using React + Tailwind CSS
+    </footer>
+  </div>
+</div>
+
+); }
